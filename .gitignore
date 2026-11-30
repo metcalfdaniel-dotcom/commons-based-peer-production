@@ -1,0 +1,11 @@
+# Local build residue only — published artifacts are tracked explicitly.
+__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+*.tmp
+*.swp
+.env
+.env.*
+.venv/
+*.local
