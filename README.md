@@ -35,7 +35,7 @@ and in the companion PDF title page.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
-| `audio/Compendium_Computational_Theology_Complete_Final.m4b` — Final 57-chapter audiobook (M4B / AAC, ~29.6 h; stored with Git LFS, so the repository holds a pointer and the hash/size below describe the LFS object) | 1,624,203,278 | `b8af7ad559deae2caeb26d4a1cfa354ec386c97b28e3fe2c79cef65f0332d744` |
+| `audio/Compendium_Computational_Theology_Complete_Final.m4b` — Final 57-chapter audiobook (M4B / AAC, ~29.6 h; dual-style native chapter markers — QuickTime and Nero, 57 each; `stik=2` Audio Book; chapter display verified on macOS and iOS; stored with Git LFS, so the repository holds a pointer and the hash/size below describe the LFS object) | 1,624,203,463 | `b45d1ec4dfc4846d8a374b3fe433c9ca733e89999c6d10e174e8c67af3e49b83` |
 | `audio/Compendium_Sources_and_Links.pdf` — Companion: all URLs, DOIs and apparatus removed from narration, grouped by chapter (334 pages) | 1,232,859 | `79a872077d566b834d266a277f48c650bf085dbbb1e57484ddf1a8a9d4a677e2` |
 | `source/compendium-of-computational-theology-vol-1-introducing-digital-humanities-to-theology-9783911056199_compress.pdf` — Source PDF, Volume 1 | 14,311,348 | `10724b7de2668f814d67d390478eb8da9fb554e1e3b92a3d387fa58845fcf0db` |
 | `source/heiBOOKS-1748-978-3-911056-65-6.pdf+.pdf` — Source PDF, Volume 2 | 11,928,114 | `5f7223bf6c712dcac8409f334d8ccfd739988134e544b4c320564e488e6ad798` |
@@ -57,9 +57,9 @@ and in the companion PDF title page.
 2. Open the book. The **table of contents / chapters** control shows all **57**
    native QuickTime chapter markers: Introduction, Foreword, the volume chapters,
    and Credits. Use it to jump between chapters.
-3. The file deliberately contains **no Nero chapters** (count 0). Some third-party
-   players read only Nero markers; Apple Books reads the QuickTime markers, so
-   chapters appear there as intended.
+3. The rebuilt file carries **both** native QuickTime chapter markers and Nero
+   chapters (**57 of each**), with `stik=2` (Audio Book). Chapter display was
+   verified on macOS and iOS after the dual-chapter rebuild.
 4. If chapters do not appear after adding the file, remove it from the library and
    re-add the local file (do not stream it from cloud storage), then reopen it.
 
