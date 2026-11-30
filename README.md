@@ -12,6 +12,7 @@ digital object identifier and reference note removed from the narrated text.
 - **Volume 2:** *Compendium of Computational Theology, Vol. 2: Introducing Theology
   to Digital Humanities*. Edited by Christopher A. Nunn and Frederike van Oorschot.
   DOI `10.11588/heibooks.1748`. Heidelberg University Publishing (heiBOOKS).
+  Catalog page: https://books.ub.uni-heidelberg.de/heibooks/catalog/book/1748
 
 The original volumes are published under **Creative Commons Attribution-ShareAlike
 4.0 International (CC BY-SA 4.0)**.
@@ -38,7 +39,7 @@ and in the companion PDF title page.
 | `source/compendium-of-computational-theology-vol-1-introducing-digital-humanities-to-theology-9783911056199_compress.pdf` — Source PDF, Volume 1 | 14,311,348 | `10724b7de2668f814d67d390478eb8da9fb554e1e3b92a3d387fa58845fcf0db` |
 | `source/heiBOOKS-1748-978-3-911056-65-6.pdf+.pdf` — Source PDF, Volume 2 | 11,928,114 | `5f7223bf6c712dcac8409f334d8ccfd739988134e544b4c320564e488e6ad798` |
 | `LICENSE` — Full Creative Commons Attribution-ShareAlike 4.0 International legal code | 20,138 | `28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5` |
-| `tools/METHOD.md` — Build method, provenance and verification record | 4,080 | `ec727e105a1dbf5f7b0b9a760f849d04219079b76b21157c7a7837334878fbb2` |
+| `tools/METHOD.md` — Build method, provenance and verification record | 4,158 | `489d241c8e64a42f97d0a3601952052508165c95dae3ba65f1007a3e969bd30f` |
 | `tools/audiobook-qa.py` — Deterministic narration text-QA linter and release gate | 12,715 | `bcdb6aaa871cf7e96abc53851949139e154f68a5ca40c6308b9e770ad15d5fd2` |
 | `tools/build_cover.py` — Cover footer generator | 1,897 | `346467a0c807f3a27466d049d0587508d20f019144a69679aa0d89846f74e389` |
 | `tools/build_companion.py` — Companion PDF content builder (from original sources) | 9,343 | `efa31bfe1ef973748caef7667b5458115b949e65fe58af985bca92bb1e8b5e91` |

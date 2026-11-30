@@ -5,7 +5,8 @@
 - Volume 1: the publisher's compressed PDF of *Introducing Digital Humanities to
   Theology*, converted to plain Markdown text.
 - Volume 2: the publisher's PDF of *Introducing Theology to Digital Humanities*,
-  extracted with `pdftotext -layout`.
+  extracted with `pdftotext -layout`. Catalog page:
+  https://books.ub.uni-heidelberg.de/heibooks/catalog/book/1748
 - Source PDFs are included verbatim under `source/`; they were copied, never edited.
 
 ## 2. Text preparation
