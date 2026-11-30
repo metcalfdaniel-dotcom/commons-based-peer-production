@@ -1,1 +1,4 @@
+# The final audiobook exceeds GitHub's 100 MiB regular-file limit and is stored
+# with Git LFS (object uploaded and verified through the GitHub LFS batch API).
 *.m4b filter=lfs diff=lfs merge=lfs -text
+audio/Compendium_Computational_Theology_Complete_Final.m4b filter=lfs diff=lfs merge=lfs -text
