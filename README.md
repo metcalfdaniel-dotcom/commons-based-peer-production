@@ -9,6 +9,7 @@ digital object identifier and reference note removed from the narrated text.
 - **Volume 1:** *Compendium of Computational Theology, Vol. 1: Introducing Digital
   Humanities to Theology*. Edited by Christopher A. Nunn and Frederike van Oorschot.
   DOI `10.11588/heibooks.1521`. Heidelberg University Publishing (heiBOOKS).
+  Catalog page: https://books.ub.uni-heidelberg.de/heibooks/catalog/book/1521
 - **Volume 2:** *Compendium of Computational Theology, Vol. 2: Introducing Theology
   to Digital Humanities*. Edited by Christopher A. Nunn and Frederike van Oorschot.
   DOI `10.11588/heibooks.1748`. Heidelberg University Publishing (heiBOOKS).
