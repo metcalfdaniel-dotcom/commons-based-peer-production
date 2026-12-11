@@ -66,7 +66,6 @@
 - Cover: one embedded image, pixel-identical to the approved draft after
   extraction.
 - PDF: 334 pages, 2,081 distinct URLs in text layer, links clickable.
-- Inherited exception retained: Vol.2 ch5 “Christian Archaeology” is 62.2 min.
 
 ## 7. Not published
 

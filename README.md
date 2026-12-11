@@ -42,7 +42,7 @@ and in the companion PDF title page.
 | `source/compendium-of-computational-theology-vol-1-introducing-digital-humanities-to-theology-9783911056199_compress.pdf` — Source PDF, Volume 1 | 14,311,348 | `10724b7de2668f814d67d390478eb8da9fb554e1e3b92a3d387fa58845fcf0db` |
 | `source/heiBOOKS-1748-978-3-911056-65-6.pdf+.pdf` — Source PDF, Volume 2 | 11,928,114 | `5f7223bf6c712dcac8409f334d8ccfd739988134e544b4c320564e488e6ad798` |
 | `LICENSE` — Full Creative Commons Attribution-ShareAlike 4.0 International legal code | 20,138 | `28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5` |
-| `tools/METHOD.md` — Build method, provenance and verification record | 4,158 | `489d241c8e64a42f97d0a3601952052508165c95dae3ba65f1007a3e969bd30f` |
+| `tools/METHOD.md` — Build method, provenance and verification record | 4,075 | `88d7b4e67905e2b6814cd6ebeb449dd7a0bed7ebaa00f0e179ec7f1be4e867c9` |
 | `tools/audiobook-qa.py` — Deterministic narration text-QA linter and release gate | 12,715 | `bcdb6aaa871cf7e96abc53851949139e154f68a5ca40c6308b9e770ad15d5fd2` |
 | `tools/build_cover.py` — Cover footer generator | 1,897 | `346467a0c807f3a27466d049d0587508d20f019144a69679aa0d89846f74e389` |
 | `tools/build_companion.py` — Companion PDF content builder (from original sources) | 9,343 | `efa31bfe1ef973748caef7667b5458115b949e65fe58af985bca92bb1e8b5e91` |
@@ -64,13 +64,6 @@ and in the companion PDF title page.
    verified on macOS and iOS after the dual-chapter rebuild.
 4. If chapters do not appear after adding the file, remove it from the library and
    re-add the local file (do not stream it from cloud storage), then reopen it.
-
-## Known exception
-
-One inherited chapter runs longer than the usual one-hour sanity threshold:
-**Volume 2, Chapter 5 — “Christian Archaeology” (62.2 minutes)**. It is present in
-the surviving source master and was not introduced by this build. It is left
-unchanged so that the 57-chapter structure and the untouched audio remain intact.
 
 ## Provenance and reproducibility
 
