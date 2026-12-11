@@ -1,6 +1,6 @@
-# Compendium of Computational Theology — Complete Audiobook
+# Commons-Based Peer Production Audiobooks
 
-> Updated scope: this repository now presents two works on cooperative / peer production of knowledge goods — the *Compendium of Computational Theology* (Vols. 1-2, below) and *Peer Production* (Benjamin Mako Hill, Christian Pentzold & Aaron Shaw, MIT Press). Each work keeps its own license; see "Licenses (per work)" at the end.
+> **A themed collection on commons-based peer production of knowledge goods.** This repository brings together two works: the *Compendium of Computational Theology* (Vols. 1-2, complete 57-chapter audiobook, CC BY-SA 4.0; below), and *Peer Production* by Benjamin Mako Hill, Christian Pentzold & Aaron Shaw (MIT Press, verbatim PDF under CC BY-NC-ND 4.0; the narrated audiobook adaptation is deliberately not published here because ND bars sharing derivatives - see `peer-production/NOTICE.md`). Each work keeps its own license; see "Licenses (per work)" at the end.
 
 A complete, 57-chapter audiobook (~29.6 hours) of both volumes of *Compendium of
 Computational Theology*, together with a companion PDF that preserves every web link,

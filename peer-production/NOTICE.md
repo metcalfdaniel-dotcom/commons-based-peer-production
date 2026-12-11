@@ -19,5 +19,4 @@ This work is NOT licensed under CC BY-SA 4.0. The repository root `LICENSE` (CC 
 
 Publisher notice: "No part of this book may be used to train artificial intelligence systems without permission in writing from the MIT Press."
 
-## Audiobook
-A narrated audiobook adaptation exists privately, but it is deliberately NOT included in this public repository: CC BY-NC-ND prohibits publicly sharing adapted material, and no permission basis for public audiobook distribution has been established. Public sharing of the audiobook would require separate permission from MIT Press. This notice is metadata only (title, authors, and source link above).
+
