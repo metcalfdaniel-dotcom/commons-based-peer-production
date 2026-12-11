@@ -1,6 +1,6 @@
 # Commons-Based Peer Production Audiobooks
 
-> **A themed collection on commons-based peer production of knowledge goods.** This repository brings together two works: the *Compendium of Computational Theology* (Vols. 1-2, complete 57-chapter audiobook, CC BY-SA 4.0; below), and *Peer Production* by Benjamin Mako Hill, Christian Pentzold & Aaron Shaw (MIT Press, verbatim PDF under CC BY-NC-ND 4.0; the narrated audiobook adaptation is deliberately not published here because ND bars sharing derivatives - see `peer-production/NOTICE.md`). Each work keeps its own license; see "Licenses (per work)" at the end.
+> **A themed collection on commons-based peer production of knowledge goods.** This repository brings together two works: the *Compendium of Computational Theology* (Vols. 1-2, complete 57-chapter audiobook, CC BY-SA 4.0; below), and *Peer Production* by Benjamin Mako Hill, Christian Pentzold & Aaron Shaw (MIT Press, verbatim PDF under CC BY-NC-ND 4.0). Each work keeps its own license; see "Licenses (per work)" at the end.
 
 A complete, 57-chapter audiobook (~29.6 hours) of both volumes of *Compendium of
 Computational Theology*, together with a companion PDF that preserves every web link,
@@ -85,7 +85,6 @@ environment variables.
 - Benjamin Mako Hill, Christian Pentzold, and Aaron Shaw, *Peer Production*, The MIT Press (Essential Knowledge series), © 2026 Massachusetts Institute of Technology, ISBN 978-0-262-05480-5.
 - Verbatim PDF (CC BY-NC-ND 4.0): [peer-production/Peer_Production_MIT_Press_9780262055307.pdf](peer-production/Peer_Production_MIT_Press_9780262055307.pdf) — see [peer-production/NOTICE.md](peer-production/NOTICE.md) for attribution, license links, and the publisher's no-AI-training notice.
 - Source: https://direct.mit.edu/books/book-pdf/2629920/book_9780262055307.pdf
-- Audiobook: a narrated adaptation is deliberately **not** published here. CC BY-NC-ND bars publicly sharing derivatives, so audio distribution would require separate MIT Press permission. See the rights note in peer-production/NOTICE.md.
 
 ## Licenses (per work)
 
