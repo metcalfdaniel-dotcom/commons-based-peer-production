@@ -8,8 +8,8 @@
 compendium-of-computational-theology/   # Compendium of Computational Theology Vols. 1-2 audiobook + companion/build files — CC BY-SA 4.0 (root LICENSE)
 compendium-of-computational-theology/audio/Compendium_Computational_Theology_Complete_Final.m4b
 compendium-of-computational-theology/audio/Compendium_Sources_and_Links.pdf
+compendium-of-computational-theology/source/Compendium_of_Computational_Theology_Vol2.pdf
 compendium-of-computational-theology/source/compendium-of-computational-theology-vol-1-introducing-digital-humanities-to-theology-9783911056199_compress.pdf
-compendium-of-computational-theology/source/heiBOOKS-1748-978-3-911056-65-6.pdf+.pdf
 compendium-of-computational-theology/tools/METHOD.md
 compendium-of-computational-theology/tools/assemble_final.py
 compendium-of-computational-theology/tools/audiobook-qa.py
@@ -63,7 +63,7 @@ and in the companion PDF title page.
 | `compendium-of-computational-theology/audio/Compendium_Computational_Theology_Complete_Final.m4b` — Final 57-chapter audiobook (M4B / AAC, ~29.6 h; dual-style native chapter markers — QuickTime and Nero, 57 each; `stik=2` Audio Book; chapter display verified on macOS and iOS; stored with Git LFS, so the repository holds a pointer and the hash/size below describe the LFS object) | 1,624,203,463 | `b45d1ec4dfc4846d8a374b3fe433c9ca733e89999c6d10e174e8c67af3e49b83` |
 | `compendium-of-computational-theology/audio/Compendium_Sources_and_Links.pdf` — Companion: all URLs, DOIs and apparatus removed from narration, grouped by chapter (334 pages) | 1,232,859 | `79a872077d566b834d266a277f48c650bf085dbbb1e57484ddf1a8a9d4a677e2` |
 | `compendium-of-computational-theology/source/compendium-of-computational-theology-vol-1-introducing-digital-humanities-to-theology-9783911056199_compress.pdf` — Source PDF, Volume 1 | 14,311,348 | `10724b7de2668f814d67d390478eb8da9fb554e1e3b92a3d387fa58845fcf0db` |
-| `compendium-of-computational-theology/source/heiBOOKS-1748-978-3-911056-65-6.pdf+.pdf` — Source PDF, Volume 2 | 11,928,114 | `5f7223bf6c712dcac8409f334d8ccfd739988134e544b4c320564e488e6ad798` |
+| `compendium-of-computational-theology/source/Compendium_of_Computational_Theology_Vol2.pdf` — Source PDF, Volume 2 | 11,928,114 | `5f7223bf6c712dcac8409f334d8ccfd739988134e544b4c320564e488e6ad798` |
 | `LICENSE` — Full Creative Commons Attribution-ShareAlike 4.0 International legal code | 20,138 | `28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5` |
 | `compendium-of-computational-theology/tools/METHOD.md` — Build method, provenance and verification record | 4,075 | `88d7b4e67905e2b6814cd6ebeb449dd7a0bed7ebaa00f0e179ec7f1be4e867c9` |
 | `compendium-of-computational-theology/tools/audiobook-qa.py` — Deterministic narration text-QA linter and release gate | 12,715 | `bcdb6aaa871cf7e96abc53851949139e154f68a5ca40c6308b9e770ad15d5fd2` |
