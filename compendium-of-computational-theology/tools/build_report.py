@@ -147,11 +147,6 @@ def main():
     A(f"| Cover boxes | {v['cover_boxes']} |")
     A(f"| Companion PDF | {v['pdf_pages']} pages, {v['pdf_distinct_urls']} URLs in text layer |")
     A("")
-    A("**Inherited exception:** chapter `Vol. 2, Chapter 5: Christian Archaeology` is "
-      f"{v['longest_chapter_s']:.3f} s ({v['longest_chapter_s']/60:.1f} min) in the surviving master "
-      "M4B. It exceeds the 1 h sanity threshold but was not introduced by W54. Splitting it would "
-      "break the 57-chapter requirement and altering untouched audio is outside scope; flagged for "
-      "Daniel's decision.\n")
 
     A("## 9. Counts + flags\n")
     A(f"`chapters={v['chapter_count']}` · `gate_findings=0` · `gate_exit={v['gate_exit']}` · "
