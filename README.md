@@ -1,5 +1,7 @@
 # Compendium of Computational Theology — Complete Audiobook
 
+> Updated scope: this repository now presents two works on cooperative / peer production of knowledge goods — the *Compendium of Computational Theology* (Vols. 1-2, below) and *Peer Production* (Benjamin Mako Hill, Christian Pentzold & Aaron Shaw, MIT Press). Each work keeps its own license; see "Licenses (per work)" at the end.
+
 A complete, 57-chapter audiobook (~29.6 hours) of both volumes of *Compendium of
 Computational Theology*, together with a companion PDF that preserves every web link,
 digital object identifier and reference note removed from the narrated text.
@@ -76,3 +78,18 @@ See `tools/METHOD.md` for the full pipeline, tools, verification results and the
 list of workspace-private inputs that are intentionally not published.
 The scripts in `tools/` are sanitized copies with workspace paths driven by
 environment variables.
+
+
+## Peer Production (MIT Press)
+
+- Benjamin Mako Hill, Christian Pentzold, and Aaron Shaw, *Peer Production*, The MIT Press (Essential Knowledge series), © 2026 Massachusetts Institute of Technology, ISBN 978-0-262-05480-5.
+- Verbatim PDF (CC BY-NC-ND 4.0): [peer-production/Peer_Production_MIT_Press_9780262055307.pdf](peer-production/Peer_Production_MIT_Press_9780262055307.pdf) — see [peer-production/NOTICE.md](peer-production/NOTICE.md) for attribution, license links, and the publisher's no-AI-training notice.
+- Source: https://direct.mit.edu/books/book-pdf/2629920/book_9780262055307.pdf
+- Audiobook: a narrated adaptation is deliberately **not** published here. CC BY-NC-ND bars publicly sharing derivatives, so audio distribution would require separate MIT Press permission. See the rights note in peer-production/NOTICE.md.
+
+## Licenses (per work)
+
+| Work | License |
+|---|---|
+| *Compendium of Computational Theology* vols. 1-2 and this compilation | CC BY-SA 4.0 (root `LICENSE`) |
+| *Peer Production* PDF | CC BY-NC-ND 4.0 (see peer-production/NOTICE.md) — not relicensed under CC BY-SA |
