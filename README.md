@@ -51,7 +51,7 @@ More on each work: [compendium/README.md](compendium/README.md) · [peer-product
 
 ## Library
 
-Eight verbatim, openly licensed peer-production and digital-humanities books are collected in [library/](library/), each unchanged under its own Creative Commons license. See [library/README.md](library/README.md) for the full table with sources and [library/LICENSE-NOTES.md](library/LICENSE-NOTES.md) for reuse terms.
+Thirteen verbatim, openly licensed peer-production and digital-humanities books are collected in [library/](library/), each unchanged under its own Creative Commons license. See [library/README.md](library/README.md) for the full table with sources and [library/LICENSE-NOTES.md](library/LICENSE-NOTES.md) for reuse terms.
 
 - *Producing Open Source Software* (CC BY-SA 4.0)
 - *Democracy, Markets and the Commons* (CC BY-SA 4.0)
@@ -61,6 +61,11 @@ Eight verbatim, openly licensed peer-production and digital-humanities books are
 - *Infrastructures of Sense-Making* (CC BY-SA 4.0)
 - *Open: The Philosophy and Practices that are Revolutionizing Education and Science* (CC BY 4.0)
 - *Die Welt der Commons* (CC BY-SA 3.0)
+- *Peer to Peer: The Commons Manifesto* (CC BY-NC-ND 4.0)
+- *The Commons: Economic Alternatives in the Digital Age* (CC BY-NC-ND 4.0)
+- *The Wealth of Networks* (CC BY-NC-SA 3.0)
+- *Open Access* (CC BY 4.0)
+- *Open Access and the Humanities* (CC BY-SA 4.0)
 
 ## File inventory
 
