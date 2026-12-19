@@ -15,7 +15,7 @@ This work is licensed under Creative Commons Attribution-NonCommercial-NoDerivat
 
 The PDF file `Peer_Production_MIT_Press_9780262055307.pdf` is shared verbatim under that license, with attribution as above. No changes were made to the file. Noncommercial sharing of the unmodified work with attribution and a link to the license is permitted.
 
-This work is NOT licensed under CC BY-SA 4.0. The repository root `LICENSE` (CC BY-SA 4.0) applies only to the *Compendium of Computational Theology* materials and does not relicense this book.
+This work is NOT licensed under CC BY-SA 4.0. The `compendium/LICENSE` file (CC BY-SA 4.0; the root `LICENSE` is a pointer) applies only to the *Compendium of Computational Theology* materials and does not relicense this book.
 
 Publisher notice: "No part of this book may be used to train artificial intelligence systems without permission in writing from the MIT Press."
 

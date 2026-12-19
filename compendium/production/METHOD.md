@@ -16,7 +16,7 @@
 - Narration text was cleaned deterministically: URLs, DOIs, ORCIDs, footnote
   markers, reference blocks and bylines were removed; rotated-PDF single-letter
   runs and truncated or dangling tails were repaired. No text was invented.
-- `tools/audiobook-qa.py` is the release gate. Checks: `REVERSED_TEXT`, `URL_LIKE`,
+- `shared/audiobook-qa.py` is the release gate. Checks: `REVERSED_TEXT`, `URL_LIKE`,
   `FOOTNOTE_FRAG`, `BYLINE_ORPHAN`, `DANGLING_TEXT`, `TRUNCATION`. `REVERSED_TEXT`
   and `URL_LIKE` are hard gates. Final result: **57 files scanned, 0 findings,
   exit 0**. Verbatim DOIs therefore appear in this document and in the companion
@@ -72,7 +72,7 @@
 The clean spoken-text directory, the chapter-order JSON, the private segmentation
 helper imported by `build_companion.py`, intermediate WAV/MP3 files, local build
 logs and workspace-specific configuration are intentionally excluded. The scripts
-in `tools/` are sanitized copies: their workspace paths come from environment
+in `compendium/production/` are sanitized copies: their workspace paths come from environment
 variables (`AUDIOBOOK_WORKSPACE`, `AUDIOBOOK_OUTPUT`, `AUDIOBOOK_QA_SCRIPT`,
 `KOKORO_TTS_BIN`, `RELEASE_REPORT`) and they are provided for provenance rather
 than turnkey re-execution.
