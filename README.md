@@ -49,6 +49,19 @@ README.md
 
 More on each work: [compendium/README.md](compendium/README.md) · [peer-production/README.md](peer-production/README.md).
 
+## Library
+
+Eight verbatim, openly licensed peer-production and digital-humanities books are collected in [library/](library/), each unchanged under its own Creative Commons license. See [library/README.md](library/README.md) for the full table with sources and [library/LICENSE-NOTES.md](library/LICENSE-NOTES.md) for reuse terms.
+
+- *Producing Open Source Software* (CC BY-SA 4.0)
+- *Democracy, Markets and the Commons* (CC BY-SA 4.0)
+- *Commons Museums* (CC BY-SA 4.0)
+- *Computing Cultures* (CC BY-SA 4.0)
+- *Cultural Heritage Data and Power* (CC BY-SA 4.0)
+- *Infrastructures of Sense-Making* (CC BY-SA 4.0)
+- *Open: The Philosophy and Practices that are Revolutionizing Education and Science* (CC BY 4.0)
+- *Die Welt der Commons* (CC BY-SA 3.0)
+
 ## File inventory
 
 SHA-256 values were recomputed after the repository restructure. `audiobook.m4b` is stored with Git LFS, so its row describes the LFS object; the pointer file itself is 135 bytes.
